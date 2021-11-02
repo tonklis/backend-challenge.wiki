@@ -1,6 +1,6 @@
 # Setup notes
 
-In dev and prod environment, the project uses sidekiq to run two background jobs: 1) bitly url shortener 2) web scraper
+In dev and prod environments, the project uses sidekiq to run two background jobs: 1) bitly url shortener 2) web scraper
 
 The bitly API key is stored in the rails secrets, I'll email the secrets.yml.key.
 
