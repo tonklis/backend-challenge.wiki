@@ -18,10 +18,10 @@ In this branch I finished the search functionality. It traverses the bi-directio
 
 In the end I select the shortest path and return it to the user in a hash format like this one:
 
-{
-"topic result 1" => [member_2nd_degree, ..., member_nt_degree, target_member],
-"topic result 2" => [member_2nd_degree, ..., member_nt_degree, target_member]
-}
+`{`
+`"topic result 1" => [member_2nd_degree, ..., member_nth_degree, target_member],`
+`"topic result 2" => [member_2nd_degree, ..., member_nth_degree, target_member]`
+`}`
 
 # Further development
 
