@@ -1,6 +1,8 @@
-# Setup notes
+# General notes
 
-In dev and prod environments, the project uses sidekiq to run two background jobs: 1) bitly url shortener 2) web scraper
+This project behaves like an API - only json views are provided.
+
+In dev and prod environments, it uses sidekiq to run two background jobs: a) bitly url shortener b) web scraper
 
 The bitly API key is stored in the rails secrets, I'll email the secrets.yml.key.
 
@@ -25,8 +27,10 @@ In the end I select the shortest path and return it to the user in a hash format
 
 # Further development
 
-Some things I wanted to do but ran out of time:
+Some important things that I'd love to continue working on (but ran out of time :)
 
-1. add tests for background jobs
-2. authentication and authorization
-3. improvement of the search algorithm
+1. Authentication and authorization
+2. Tests for background jobs
+3. Improvement of the search algorithm. Some ideas for this: 
+* maybe the shortest path was just nice to have and we can stop the traversing as soon as a first path is found 
+* asynchronously create a weighted tree every time a friendship is added and perform the search on it. We would sacrifice real time results but we would have lots of room of improvement for performance and scalability
