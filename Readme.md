@@ -16,7 +16,7 @@ By the end of it I managed to cover the required use cases but my search algorit
 
 ## Overtime
 
-In this branch I finished the search functionality. It traverses the bi-directional friendships from a source member, and returns all of the possible paths that might lead to the topic (if found outside the direct friendships).
+In this branch I finished the search functionality. It traverses the bi-directional friendships from a source member, and returns all of the possible paths that lead to the topic (if found outside the direct friendships).
 
 In the end I select the shortest path and return it to the user in a hash format like this one:
 
