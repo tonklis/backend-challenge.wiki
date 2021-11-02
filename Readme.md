@@ -33,4 +33,4 @@ Some important things that I'd love to continue working on (but ran out of time 
 2. Tests for background jobs
 3. Improvement of the search algorithm. Some ideas for this: 
 * I tried hard to provide the shortest path but maybe it is just nice to have and I can stop the traversing as soon as a first path is found 
-* asynchronously create a weighted tree every time a friendship is added and perform the search on it. We would sacrifice real time results but we would have lots of room of improvement for performance and scalability
+* asynchronously create a weighted tree every time a friendship is added and perform the search on it. We would sacrifice real time results but we would have lots of room for improvement on performance and scalability
