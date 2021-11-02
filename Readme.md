@@ -12,7 +12,7 @@ The bitly API key is stored in the rails secrets, I'll email the secrets.yml.key
 
 During the 4 hour limit I periodically committed everything directly into master. 
 
-By the end of I managed to cover the required use cases but my search algorithm was a bit faulty.
+By the end of it I managed to cover the required use cases but my search algorithm was a bit faulty.
 
 ## Overtime
 
